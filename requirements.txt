@@ -1,6 +1,0 @@
-openai>=1.40
-python-dotenv>=1.0
-rich>=13.7
-prompt_toolkit>=3.0
-pillow>=10.0
-maturin>=1.5
