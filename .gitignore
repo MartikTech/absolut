@@ -7,15 +7,3 @@ __pycache__/
 *.db-shm
 rust/target/
 .vscode/
-
-Cargo.toml
-
-src/lib.rs
-
-src/screen.rs
-
-src/input.rs
-
-src/system.rs
-
-src/vision.rs
