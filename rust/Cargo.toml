@@ -1,0 +1,12 @@
+[package]
+name = "desktop-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "desktop_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.27", features = ["extension-module"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
